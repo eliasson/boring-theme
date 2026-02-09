@@ -1,0 +1,28 @@
+<idea-plugin>
+    <id>com.boring.theme</id>
+    <name>Boring Theme</name>
+    <vendor email="support@boringtheme.com" url="https://github.com/boring-theme">Boring Co.</vendor>
+
+    <description><![CDATA[
+    A super simple and minimalist theme for IntelliJ, Rider, and WebStorm.
+    <br/>
+    Features:
+    <ul>
+        <li>Black-ish text on Off-White background</li>
+        <li>Bold types and function names</li>
+        <li>Purple strings</li>
+        <li>Pink-ish comments (non-italic)</li>
+        <li>Orange warnings and Red errors</li>
+    </ul>
+    ]]></description>
+
+    <!-- Product and plugin compatibility requirements.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
+    <depends>com.intellij.modules.platform</depends>
+
+    <!-- Extension points defined by the plugin.
+         Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
+    <extensions defaultExtensionNs="com.intellij">
+        <themeProvider id="boring.theme" path="/boring.theme.json"/>
+    </extensions>
+</idea-plugin>

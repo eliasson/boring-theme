@@ -1,0 +1,31 @@
+{
+  "name": "Boring Theme",
+  "dark": false,
+  "author": "Boring Co.",
+  "editorScheme": "/boring.xml",
+  "ui": {
+    "*": {
+      "background": "#FAFAFA",
+      "foreground": "#252525",
+      "borderColor": "#E0E0E0",
+      "selectionBackground": "#ECECEC",
+      "selectionForeground": "#252525",
+      "separatorColor": "#E0E0E0"
+    },
+    "Tree": {
+      "selectionBackground": "#ECECEC",
+      "selectionForeground": "#252525"
+    },
+    "List": {
+      "selectionBackground": "#ECECEC",
+      "selectionForeground": "#252525"
+    },
+    "Table": {
+      "selectionBackground": "#ECECEC",
+      "selectionForeground": "#252525"
+    },
+    "Label": {
+      "foreground": "#252525"
+    }
+  }
+}
