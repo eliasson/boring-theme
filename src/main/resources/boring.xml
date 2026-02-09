@@ -112,6 +112,12 @@
         <option name="ERROR_STRIPE_COLOR" value="F39C12" />
       </value>
     </option>
+    <option name="NOT_USED_ELEMENT_ATTRIBUTES">
+      <value>
+        <option name="BACKGROUND" value="FFE0B2" />
+        <option name="ERROR_STRIPE_COLOR" value="F39C12" />
+      </value>
+    </option>
     <option name="TYPO">
       <value>
         <option name="EFFECT_COLOR" value="F39C12" />
