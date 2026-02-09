@@ -2,7 +2,7 @@
     <id>com.boring.theme</id>
     <name>Boring Theme</name>
     <version>__VERSION__</version>
-    <vendor email="support@boringtheme.com" url="https://github.com/boring-theme">Boring Co.</vendor>
+    <vendor email="markus.eliasson@proton.me" url="https://markuseliasson.se">Markus Eliasson</vendor>
 
     <description><![CDATA[
     A super simple and minimalist theme for IntelliJ, Rider, and WebStorm.
@@ -12,7 +12,7 @@
         <li>Black-ish text on Off-White background</li>
         <li>Bold types and function names</li>
         <li>Purple strings</li>
-        <li>Pink-ish comments (non-italic)</li>
+        <li>Gray comments (non-italic)</li>
         <li>Orange warnings and Red errors</li>
     </ul>
     ]]></description>
