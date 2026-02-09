@@ -8,20 +8,20 @@
       "background": "#FAFAFA",
       "foreground": "#252525",
       "borderColor": "#E0E0E0",
-      "selectionBackground": "#ECECEC",
+      "selectionBackground": "#D2B4DE",
       "selectionForeground": "#252525",
       "separatorColor": "#E0E0E0"
     },
     "Tree": {
-      "selectionBackground": "#ECECEC",
+      "selectionBackground": "#D2B4DE",
       "selectionForeground": "#252525"
     },
     "List": {
-      "selectionBackground": "#ECECEC",
+      "selectionBackground": "#D2B4DE",
       "selectionForeground": "#252525"
     },
     "Table": {
-      "selectionBackground": "#ECECEC",
+      "selectionBackground": "#D2B4DE",
       "selectionForeground": "#252525"
     },
     "Label": {
