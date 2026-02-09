@@ -1,6 +1,7 @@
 <idea-plugin>
     <id>com.boring.theme</id>
     <name>Boring Theme</name>
+    <version>__VERSION__</version>
     <vendor email="support@boringtheme.com" url="https://github.com/boring-theme">Boring Co.</vendor>
 
     <description><![CDATA[

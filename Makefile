@@ -1,8 +1,10 @@
 # Makefile for Boring Theme
 
-PLUGIN_NAME = BoringTheme.jar
+VERSION := $(shell cat VERSION)
+PLUGIN_NAME = BoringTheme-$(VERSION).jar
 SOURCE_DIR = src/main/resources
 BUILD_DIR = build
+STAGING_DIR = $(BUILD_DIR)/staging
 
 .PHONY: all clean build install-hint
 
@@ -11,8 +13,12 @@ all: build
 # Build the JAR file
 build:
 	@mkdir -p $(BUILD_DIR)
+	@rm -rf $(STAGING_DIR)
+	@mkdir -p $(STAGING_DIR)
+	@cp -r $(SOURCE_DIR)/* $(STAGING_DIR)/
+	@sed -i 's/__VERSION__/$(VERSION)/g' $(STAGING_DIR)/META-INF/plugin.xml
 	@echo "Building $(PLUGIN_NAME)..."
-	@cd $(SOURCE_DIR) && jar cf ../../../$(BUILD_DIR)/$(PLUGIN_NAME) .
+	@cd $(STAGING_DIR) && jar cf ../$(PLUGIN_NAME) .
 	@echo "Build successful! Artifact located at: $(BUILD_DIR)/$(PLUGIN_NAME)"
 
 # Clean build artifacts
