@@ -102,9 +102,8 @@
     <!-- WARNINGS & ERRORS -->
     <option name="ERRORS_ATTRIBUTES">
       <value>
-        <option name="EFFECT_COLOR" value="C0392B" />
+        <option name="BACKGROUND" value="FFCDD2" />
         <option name="ERROR_STRIPE_COLOR" value="C0392B" />
-        <option name="EFFECT_TYPE" value="2" />
       </value>
     </option>
     <option name="WARNING_ATTRIBUTES">
