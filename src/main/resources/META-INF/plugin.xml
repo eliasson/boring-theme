@@ -25,5 +25,6 @@
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-extension-points.html -->
     <extensions defaultExtensionNs="com.intellij">
         <themeProvider id="boring.theme" path="/boring.theme.json"/>
+        <themeProvider id="boring.theme.dark" path="/boring_dark.theme.json"/>
     </extensions>
 </idea-plugin>
