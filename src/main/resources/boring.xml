@@ -31,39 +31,39 @@
       </value>
     </option>
 
-    <!-- COMMENTS (Gray, No Italic) -->
+    <!-- COMMENTS (Pink-ish, No Italic) -->
     <option name="DEFAULT_BLOCK_COMMENT">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
         <option name="FONT_TYPE" value="0" />
       </value>
     </option>
     <option name="DEFAULT_LINE_COMMENT">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
         <option name="FONT_TYPE" value="0" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
         <option name="FONT_TYPE" value="0" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
         <option name="FONT_TYPE" value="0" />
       </value>
     </option>
     <option name="DEFAULT_DOC_COMMENT_TAG_VALUE">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
       </value>
     </option>
     <option name="DEFAULT_DOC_MARKUP">
       <value>
-        <option name="FOREGROUND" value="858585" />
+        <option name="FOREGROUND" value="C25E83" />
       </value>
     </option>
 
