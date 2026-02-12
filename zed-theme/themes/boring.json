@@ -1,0 +1,146 @@
+{
+  "name": "Boring Theme",
+  "author": "Markus Eliasson",
+  "themes": [
+    {
+      "name": "Boring Theme",
+      "appearance": "light",
+      "style": {
+        "colors": {
+          "editor.background": "#FAFAFA",
+          "editor.foreground": "#252525",
+          "editor.active_line.background": "#ECECEC",
+          "editor.line_number": "#AAAAAA",
+          "editor.selection.background": "#D2B4DE",
+          "terminal.background": "#FAFAFA",
+          "terminal.foreground": "#252525",
+          "tab.active_background": "#FAFAFA",
+          "tab.inactive_background": "#E0E0E0",
+          "toolbar.background": "#FAFAFA",
+          "panel.background": "#FAFAFA",
+          "border": "#E0E0E0",
+          "status_bar.background": "#FAFAFA"
+        },
+        "syntax": {
+          "comment": {
+            "color": "#C25E83",
+            "font_style": "normal"
+          },
+          "comment.doc": {
+            "color": "#C25E83"
+          },
+          "string": {
+            "color": "#8E44AD"
+          },
+          "string.escape": {
+            "color": "#8E44AD"
+          },
+          "keyword": {
+            "color": "#252525"
+          },
+          "function": {
+            "color": "#252525",
+            "font_weight": 700
+          },
+          "function.method": {
+            "color": "#252525",
+            "font_weight": 700
+          },
+          "type": {
+            "color": "#252525",
+            "font_weight": 700
+          },
+          "constructor": {
+            "color": "#252525",
+            "font_weight": 700
+          },
+          "variable": {
+            "color": "#252525"
+          },
+          "constant": {
+            "color": "#252525"
+          },
+          "property": {
+            "color": "#252525"
+          },
+          "operator": {
+            "color": "#252525"
+          },
+          "punctuation": {
+            "color": "#252525"
+          }
+        }
+      }
+    },
+    {
+      "name": "Boring Theme (Dark)",
+      "appearance": "dark",
+      "style": {
+        "colors": {
+          "editor.background": "#2B2833",
+          "editor.foreground": "#EAEAEA",
+          "editor.active_line.background": "#35323D",
+          "editor.line_number": "#606060",
+          "editor.selection.background": "#5B446E",
+          "terminal.background": "#2B2833",
+          "terminal.foreground": "#EAEAEA",
+          "tab.active_background": "#2B2833",
+          "tab.inactive_background": "#3F3C48",
+          "toolbar.background": "#2B2833",
+          "panel.background": "#2B2833",
+          "border": "#3F3C48",
+          "status_bar.background": "#2B2833"
+        },
+        "syntax": {
+          "comment": {
+            "color": "#DB8BAC",
+            "font_style": "normal"
+          },
+          "comment.doc": {
+            "color": "#DB8BAC"
+          },
+          "string": {
+            "color": "#A569BD"
+          },
+          "string.escape": {
+            "color": "#A569BD"
+          },
+          "keyword": {
+            "color": "#EAEAEA"
+          },
+          "function": {
+            "color": "#EAEAEA",
+            "font_weight": 700
+          },
+          "function.method": {
+            "color": "#EAEAEA",
+            "font_weight": 700
+          },
+          "type": {
+            "color": "#EAEAEA",
+            "font_weight": 700
+          },
+          "constructor": {
+            "color": "#EAEAEA",
+            "font_weight": 700
+          },
+          "variable": {
+            "color": "#EAEAEA"
+          },
+          "constant": {
+            "color": "#EAEAEA"
+          },
+          "property": {
+            "color": "#EAEAEA"
+          },
+          "operator": {
+            "color": "#EAEAEA"
+          },
+          "punctuation": {
+            "color": "#EAEAEA"
+          }
+        }
+      }
+    }
+  ]
+}
