@@ -4,6 +4,9 @@ Minimal theme using only a few colors, focus on high readability and reasonable 
 
 I think many of today's themes are too colourful, it both becomes distracting and makes it hard to see important visual feedback as hints, warnings and errors.
 
+![Light Theme](light.png)
+![Dark Theme](dark.png)
+
 ## Supported Editors
 
 - **JetBrains IDEs** (IntelliJ, Rider, WebStorm, etc.)
