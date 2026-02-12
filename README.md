@@ -7,7 +7,7 @@ I think many of today's themes are too colourful, it both becomes distracting an
 ## Supported Editors
 
 - **JetBrains IDEs** (IntelliJ, Rider, WebStorm, etc.)
-- **Zed**
+- **Zed** (WIP)
 
 ## JetBrains IDE
 
