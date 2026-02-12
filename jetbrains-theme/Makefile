@@ -1,6 +1,6 @@
 # Makefile for Boring Theme
 
-VERSION := $(shell cat VERSION)
+VERSION := $(shell cat ../VERSION)
 PLUGIN_NAME = BoringTheme-$(VERSION).jar
 SOURCE_DIR = src/main/resources
 BUILD_DIR = build
