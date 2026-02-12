@@ -1,7 +1,7 @@
 {
   "name": "Boring Theme",
   "dark": false,
-  "author": "Boring Co.",
+  "author": "markus.eliasson@proton.me",
   "editorScheme": "/boring.xml",
   "ui": {
     "*": {
