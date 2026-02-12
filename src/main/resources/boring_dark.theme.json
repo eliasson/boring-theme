@@ -5,27 +5,27 @@
   "editorScheme": "/boring_dark.xml",
   "ui": {
     "*": {
-      "background": "#252525",
-      "foreground": "#E0E0E0",
-      "borderColor": "#3C3C3C",
+      "background": "#2B2833",
+      "foreground": "#EAEAEA",
+      "borderColor": "#3F3C48",
       "selectionBackground": "#5B446E",
-      "selectionForeground": "#E0E0E0",
-      "separatorColor": "#3C3C3C"
+      "selectionForeground": "#EAEAEA",
+      "separatorColor": "#3F3C48"
     },
     "Tree": {
       "selectionBackground": "#5B446E",
-      "selectionForeground": "#E0E0E0"
+      "selectionForeground": "#EAEAEA"
     },
     "List": {
       "selectionBackground": "#5B446E",
-      "selectionForeground": "#E0E0E0"
+      "selectionForeground": "#EAEAEA"
     },
     "Table": {
       "selectionBackground": "#5B446E",
-      "selectionForeground": "#E0E0E0"
+      "selectionForeground": "#EAEAEA"
     },
     "Label": {
-      "foreground": "#E0E0E0"
+      "foreground": "#EAEAEA"
     }
   }
 }
